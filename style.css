@@ -1,0 +1,82 @@
+.list {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    justify-content: center;
+}
+
+.percent {
+    text-decoration: line-through;
+}
+.smoothie {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    
+}
+.coctel {
+    width: 500px;
+    height: 500px;
+    gap: 60px;
+}
+.smooth {
+    width: 500px;
+    height: 500px;
+}
+.hryvna {
+    text-decoration: line-through;
+}
+body {
+    background-color: aqua;
+}
+.blackfriday {
+    animation: jump 1s infinite;
+    font-weight: 500px;
+}
+@keyframes jump{
+ 50% {
+    transform: translateY(-15px);
+ }
+}
+.competion {
+    color: purple;
+}
+.pack {
+   display: flex;
+    gap: 20px;
+    justify-content: center;
+     
+}
+.bigsmoothie {
+ width: 500px;
+    height: 500px;
+}
+.pink {
+    color: pink;
+}
+.orange {
+color: orange;
+}
+.color{
+    animation: colorChange 3s infinite;
+}
+
+@keyframes colorChange{
+    0%{color:red;}
+    50%{color:blue;}
+    100%{color:green;}
+}
+.anonim {
+    .blink{
+    animation: blink 1s infinite;
+}
+
+@keyframes blink{
+    50%{
+        opacity: 0;
+    }
+}
+}
+.red {
+    color: red;
+}
